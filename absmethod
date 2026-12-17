@@ -1,0 +1,20 @@
+from abc import ABC, abstractmethod
+
+class Absclass(ABC):
+
+    def print(self,x):
+        print("Passed Value: ", x)
+
+
+    @abstractmethod
+    def task(self):
+        print("We are in abstract class Task")
+
+class test_Class(Absclass):
+    def task(self):
+        print("We are in test_Class Task")
+
+test_obj = test_Class()
+test_obj.task()
+test_obj.print(100)
+
